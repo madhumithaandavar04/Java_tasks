@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"Task6a","l":"main()","k":"6"},{"p":"<Unnamed>","c":"Task6a","l":"multiply(int, int)","u":"multiply(int,int)"},{"p":"<Unnamed>","c":"Task6a","l":"Task6a()","u":"%3Cinit%3E()","k":"3"}];updateSearchResults();
