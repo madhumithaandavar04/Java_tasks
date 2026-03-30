@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/VehicleManagementSystem.iml" filepath="$PROJECT_DIR$/VehicleManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EmployeeManagement.iml" filepath="$PROJECT_DIR$/EmployeeManagement.iml" />
     </modules>
   </component>
 </project>
