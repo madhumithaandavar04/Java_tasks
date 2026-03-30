@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/LambdaFunctions.iml" filepath="$PROJECT_DIR$/LambdaFunctions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ReentrantLock.iml" filepath="$PROJECT_DIR$/ReentrantLock.iml" />
     </modules>
   </component>
 </project>
